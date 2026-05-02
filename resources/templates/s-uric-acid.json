@@ -1,0 +1,20 @@
+{
+  "id": "template-s-uric-acid",
+  "name": "S. Uric acid",
+  "nameArabic": "حمض اليوريك",
+  "category": "Clinical Chemistry",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-uric-acid",
+      "name": "Serum Uric Acid",
+      "nameArabic": "حمض اليوريك",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-uric-m", "gender": "male", "min": 3.5, "max": 7.2, "displayText": "3.5 - 7.2"}, {"id": "ref-uric-f", "gender": "female", "min": 2.6, "max": 6.0, "displayText": "2.6 - 6.0"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

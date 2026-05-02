@@ -1,0 +1,20 @@
+{
+  "id": "template-tt4",
+  "name": "TT4",
+  "nameArabic": "هرمون T4 الكلي",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-tt4",
+      "name": "Total T4",
+      "nameArabic": "هرمون T4 الكلي",
+      "type": "text",
+      "unit": "µg/dL",
+      "referenceRanges": [{"id": "ref-tt4", "gender": "both", "min": 5.0, "max": 12.0, "displayText": "5.0 - 12.0"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

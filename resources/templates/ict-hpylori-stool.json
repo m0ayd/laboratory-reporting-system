@@ -1,0 +1,21 @@
+{
+  "id": "template-ict-hpylori-stool",
+  "name": "ICT for H. pylori (Stool)",
+  "nameArabic": "جرثومة المعدة (براز)",
+  "category": "Microbiology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-hpylori-stool",
+      "name": "H. pylori (Stool)",
+      "nameArabic": "جرثومة المعدة (براز)",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

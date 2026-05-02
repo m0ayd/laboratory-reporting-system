@@ -1,0 +1,98 @@
+# Electron Builder Configuration
+# Laboratory Reporting System - Al-Radwan Advanced Laboratory
+
+appId: com.alradwan.laboratory-reporting-system
+productName: Laboratory Reporting System
+copyright: Copyright © 2024 Al-Radwan Advanced Laboratory
+
+# Build directories
+directories:
+  output: release
+  buildResources: resources
+
+# File patterns to include
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - "!**/*.map"
+  - "!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}"
+  - "!**/node_modules/*/{test,__tests__,tests,powered-test,example,examples}"
+  - "!**/node_modules/*.d.ts"
+  - "!**/node_modules/.bin"
+  - "!**/*.{iml,o,hprof,orig,pyc,pyo,rbc,swp,csproj,sln,xproj}"
+  - "!.editorconfig"
+  - "!**/._*"
+  - "!**/{.DS_Store,.git,.hg,.svn,CVS,RCS,SCCS,.gitignore,.gitattributes}"
+
+# Extra resources (fonts, templates, icon)
+extraResources:
+  - from: resources/fonts
+    to: fonts
+    filter:
+      - "**/*"
+  - from: resources/templates
+    to: templates
+    filter:
+      - "**/*.json"
+      - "**/*.ts"
+  - from: resources/icon.ico
+    to: icon.ico
+    filter:
+      - "**/*"
+
+# ASAR packaging
+asar: true
+asarUnpack:
+  - "**/*.node"
+
+# Windows configuration
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+        - ia32
+  icon: resources/icon.ico
+  publisherName: Al-Radwan Advanced Laboratory
+  requestedExecutionLevel: asInvoker
+  artifactName: ${productName}-${version}-win-${arch}.${ext}
+
+# NSIS installer configuration
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  allowElevation: true
+  installerIcon: resources/icon.ico
+  uninstallerIcon: resources/icon.ico
+  installerHeaderIcon: resources/icon.ico
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Laboratory Reporting System
+  perMachine: false
+  # IMPORTANT: Do not delete app data on uninstall to preserve user data
+  deleteAppDataOnUninstall: false
+  license: LICENSE.txt
+  warningsAsErrors: false
+  runAfterFinish: true
+  menuCategory: Medical Laboratory
+
+# Portable configuration (alternative to installer)
+portable:
+  artifactName: ${productName}-${version}-portable.${ext}
+
+# GitHub publish configuration
+publish:
+  provider: github
+  owner: m0ayd
+  repo: laboratory-reporting-system
+  releaseType: release
+
+# Native dependencies rebuild
+npmRebuild: true
+nodeGypRebuild: false
+
+# Compression
+compression: normal
+
+# Remove default app
+removePackageScripts: true

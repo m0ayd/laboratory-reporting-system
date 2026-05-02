@@ -1,0 +1,20 @@
+{
+  "id": "template-hba1c",
+  "name": "HbA1c",
+  "nameArabic": "السكر التراكمي",
+  "category": "Clinical Chemistry",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-hba1c",
+      "name": "HbA1c",
+      "nameArabic": "السكر التراكمي",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-hba1c", "gender": "both", "max": 5.7, "displayText": "< 5.7 (Normal), 5.7-6.4 (Pre-diabetic), ≥6.5 (Diabetic)"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

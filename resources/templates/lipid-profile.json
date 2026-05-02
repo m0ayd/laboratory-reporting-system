@@ -1,0 +1,56 @@
+{
+  "id": "template-lipid-profile",
+  "name": "Lipid profile",
+  "nameArabic": "صورة الدهون",
+  "category": "Clinical Chemistry",
+  "isComplex": true,
+  "fields": [
+    {
+      "id": "field-cholesterol",
+      "name": "Total Cholesterol",
+      "nameArabic": "الكوليسترول الكلي",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-chol", "gender": "both", "max": 200, "displayText": "< 200"}],
+      "order": 1
+    },
+    {
+      "id": "field-tg",
+      "name": "Triglycerides",
+      "nameArabic": "الدهون الثلاثية",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-tg", "gender": "both", "max": 150, "displayText": "< 150"}],
+      "order": 2
+    },
+    {
+      "id": "field-hdl",
+      "name": "HDL",
+      "nameArabic": "الكوليسترول الجيد",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-hdl", "gender": "both", "min": 40, "displayText": "> 40"}],
+      "order": 3
+    },
+    {
+      "id": "field-ldl",
+      "name": "LDL",
+      "nameArabic": "الكوليسترول الضار",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-ldl", "gender": "both", "max": 100, "displayText": "< 100"}],
+      "order": 4
+    },
+    {
+      "id": "field-vldl",
+      "name": "VLDL",
+      "nameArabic": "VLDL",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-vldl", "gender": "both", "max": 30, "displayText": "< 30"}],
+      "order": 5
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

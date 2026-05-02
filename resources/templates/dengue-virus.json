@@ -1,0 +1,21 @@
+{
+  "id": "template-dengue-virus",
+  "name": "Dengue virus",
+  "nameArabic": "حمى الضنك",
+  "category": "Virology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-dengue",
+      "name": "Dengue Fever",
+      "nameArabic": "حمى الضنك",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

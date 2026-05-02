@@ -1,0 +1,20 @@
+{
+  "id": "template-rbg",
+  "name": "RBG",
+  "nameArabic": "سكر عشوائي",
+  "category": "Clinical Chemistry",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-rbg",
+      "name": "RBG",
+      "nameArabic": "سكر عشوائي",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-rbg", "gender": "both", "max": 200, "displayText": "< 200"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

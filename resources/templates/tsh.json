@@ -1,0 +1,20 @@
+{
+  "id": "template-tsh",
+  "name": "TSH",
+  "nameArabic": "هرمون الغدة الدرقية",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-tsh",
+      "name": "TSH",
+      "nameArabic": "هرمون الغدة الدرقية",
+      "type": "text",
+      "unit": "mIU/L",
+      "referenceRanges": [{"id": "ref-tsh", "gender": "both", "min": 0.4, "max": 4.0, "displayText": "0.4 - 4.0"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "template-tt3",
+  "name": "TT3",
+  "nameArabic": "هرمون T3 الكلي",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-tt3",
+      "name": "Total T3",
+      "nameArabic": "هرمون T3 الكلي",
+      "type": "text",
+      "unit": "ng/dL",
+      "referenceRanges": [{"id": "ref-tt3", "gender": "both", "min": 80, "max": 200, "displayText": "80 - 200"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "template-prl",
+  "name": "PRL",
+  "nameArabic": "هرمون الحليب",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-prl",
+      "name": "Prolactin",
+      "nameArabic": "هرمون الحليب",
+      "type": "text",
+      "unit": "ng/mL",
+      "referenceRanges": [{"id": "ref-prl-m", "gender": "male", "min": 4.0, "max": 15.2, "displayText": "4.0 - 15.2"}, {"id": "ref-prl-f", "gender": "female", "min": 4.7, "max": 23.3, "displayText": "4.7 - 23.3"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

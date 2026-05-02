@@ -1,0 +1,75 @@
+{
+  "id": "template-semen-analysis",
+  "name": "Semen analysis",
+  "nameArabic": "تحليل السائل المنوي",
+  "category": "Semen Analysis",
+  "isComplex": true,
+  "fields": [
+    {
+      "id": "field-volume",
+      "name": "Volume",
+      "nameArabic": "الحجم",
+      "type": "text",
+      "unit": "mL",
+      "referenceRanges": [{"id": "ref-vol", "gender": "male", "min": 1.5, "displayText": "≥ 1.5"}],
+      "order": 1
+    },
+    {
+      "id": "field-color",
+      "name": "Color",
+      "nameArabic": "اللون",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Grayish-white", "Yellow", "Clear"],
+      "referenceRanges": [],
+      "order": 2
+    },
+    {
+      "id": "field-liquefaction",
+      "name": "Liquefaction Time",
+      "nameArabic": "زمن التميع",
+      "type": "text",
+      "unit": "min",
+      "referenceRanges": [{"id": "ref-liq", "gender": "male", "max": 60, "displayText": "< 60"}],
+      "order": 3
+    },
+    {
+      "id": "field-ph",
+      "name": "pH",
+      "nameArabic": "الحموضة",
+      "type": "text",
+      "unit": "",
+      "referenceRanges": [{"id": "ref-ph", "gender": "male", "min": 7.2, "displayText": "≥ 7.2"}],
+      "order": 4
+    },
+    {
+      "id": "field-count",
+      "name": "Sperm Count",
+      "nameArabic": "عدد الحيوانات المنوية",
+      "type": "text",
+      "unit": "×10⁶/mL",
+      "referenceRanges": [{"id": "ref-count", "gender": "male", "min": 15, "displayText": "≥ 15"}],
+      "order": 5
+    },
+    {
+      "id": "field-motility",
+      "name": "Total Motility",
+      "nameArabic": "الحركة الكلية",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-mot", "gender": "male", "min": 40, "displayText": "≥ 40"}],
+      "order": 6
+    },
+    {
+      "id": "field-morphology",
+      "name": "Normal Morphology",
+      "nameArabic": "الشكل الطبيعي",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-morph", "gender": "male", "min": 4, "displayText": "≥ 4"}],
+      "order": 7
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

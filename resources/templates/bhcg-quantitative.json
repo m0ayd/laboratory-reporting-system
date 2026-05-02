@@ -1,0 +1,20 @@
+{
+  "id": "template-bhcg-quantitative",
+  "name": "BHCG (Quantitative)",
+  "nameArabic": "هرمون الحمل الكمي",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-bhcg",
+      "name": "Beta HCG",
+      "nameArabic": "هرمون الحمل الكمي",
+      "type": "text",
+      "unit": "mIU/mL",
+      "referenceRanges": [{"id": "ref-bhcg", "gender": "female", "displayText": "< 5 (Non-pregnant)"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

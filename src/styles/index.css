@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Arabic Font Support - Noto Sans Arabic (embedded woff2) */
+@font-face {
+  font-family: 'Noto Sans Arabic';
+  src: url('/fonts/NotoSansArabic-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Sans Arabic';
+  src: url('/fonts/NotoSansArabic-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* RTL containers for Arabic content */
+.arabic-text {
+  font-family: 'Noto Sans Arabic', sans-serif;
+  direction: rtl;
+  text-align: right;
+}
+
+.font-arabic {
+  font-family: 'Noto Sans Arabic', sans-serif;
+}
+
+/* Base styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.dark body {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+.dark .bg-white {
+  background-color: #0f172a !important;
+}
+
+.dark .bg-gray-50 {
+  background-color: #111827 !important;
+}
+
+.dark .bg-gray-100 {
+  background-color: #1f2937 !important;
+}
+
+.dark .bg-gray-200 {
+  background-color: #1e293b !important;
+}
+
+.dark .bg-blue-50 {
+  background-color: #0f172a !important;
+}
+
+.dark .bg-blue-100 {
+  background-color: #1e293b !important;
+}
+
+.dark .bg-red-50 {
+  background-color: #2b1111 !important;
+}
+
+.dark .bg-green-50 {
+  background-color: #042f1f !important;
+}
+
+.dark .text-gray-800,
+.dark .text-gray-700 {
+  color: #f8fafc !important;
+}
+
+.dark .text-gray-600,
+.dark .text-gray-500,
+.dark .text-gray-400 {
+  color: #94a3b8 !important;
+}
+
+.dark .border-gray-200,
+.dark .border-gray-100,
+.dark .border-gray-300 {
+  border-color: #334155 !important;
+}
+
+.dark input,
+.dark textarea,
+.dark select,
+.dark .input,
+.dark .select,
+.dark .form-control {
+  background-color: #020617 !important;
+  color: #f8fafc !important;
+  border-color: #334155 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+.dark input:focus,
+.dark textarea:focus,
+.dark select:focus,
+.dark .input:focus,
+.dark .select:focus,
+.dark .form-control:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.25);
+  border-color: #2563eb !important;
+}
+
+.dark .hover\:bg-gray-50:hover {
+  background-color: #111827 !important;
+}
+
+.dark .hover\:bg-gray-100:hover {
+  background-color: #1f2937 !important;
+}
+
+.dark .hover\:bg-gray-200:hover {
+  background-color: #1e293b !important;
+}
+
+.dark .hover\:text-gray-800:hover {
+  color: #f8fafc !important;
+}
+
+/* A4 Print Layout */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  
+  .print-page {
+    width: 210mm;
+    min-height: 297mm;
+    font-family: 'Noto Sans Arabic', Arial, sans-serif;
+  }
+  
+  .lab-name, .patient-name, .address {
+    font-family: 'Noto Sans Arabic', sans-serif;
+    direction: rtl;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+
+  /* Recharts SVG charts – ensure they render in print */
+  .recharts-wrapper,
+  .recharts-surface {
+    overflow: visible !important;
+  }
+
+  .recharts-wrapper svg {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

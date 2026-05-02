@@ -1,0 +1,20 @@
+{
+  "id": "template-psa",
+  "name": "PSA",
+  "nameArabic": "مستضد البروستاتا النوعي",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-psa",
+      "name": "Total PSA",
+      "nameArabic": "PSA الكلي",
+      "type": "text",
+      "unit": "ng/mL",
+      "referenceRanges": [{"id": "ref-psa", "gender": "male", "max": 4.0, "displayText": "< 4.0"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

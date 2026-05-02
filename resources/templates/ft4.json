@@ -1,0 +1,20 @@
+{
+  "id": "template-ft4",
+  "name": "FT4",
+  "nameArabic": "هرمون T4 الحر",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-ft4",
+      "name": "Free T4",
+      "nameArabic": "هرمون T4 الحر",
+      "type": "text",
+      "unit": "ng/dL",
+      "referenceRanges": [{"id": "ref-ft4", "gender": "both", "min": 0.8, "max": 1.8, "displayText": "0.8 - 1.8"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

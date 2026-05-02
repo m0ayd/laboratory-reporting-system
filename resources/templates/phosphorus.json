@@ -1,0 +1,20 @@
+{
+  "id": "template-phosphorus",
+  "name": "Phosphorus (P)",
+  "nameArabic": "الفوسفور",
+  "category": "Clinical Chemistry",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-phosphorus",
+      "name": "Phosphorus",
+      "nameArabic": "الفوسفور",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-phos", "gender": "both", "min": 2.5, "max": 4.5, "displayText": "2.5 - 4.5"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "template-pbp",
+  "name": "PBP",
+  "nameArabic": "فيلم الدم المحيطي",
+  "category": "Hematology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-pbp-result",
+      "name": "PBP Result",
+      "nameArabic": "نتيجة فيلم الدم",
+      "type": "textarea",
+      "unit": "",
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

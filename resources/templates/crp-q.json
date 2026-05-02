@@ -1,0 +1,20 @@
+{
+  "id": "template-crp-q",
+  "name": "CRP (Q)",
+  "nameArabic": "بروتين سي التفاعلي الكمي",
+  "category": "Serology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-crp",
+      "name": "CRP (Quantitative)",
+      "nameArabic": "بروتين سي التفاعلي",
+      "type": "text",
+      "unit": "mg/L",
+      "referenceRanges": [{"id": "ref-crp", "gender": "both", "max": 6, "displayText": "< 6"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

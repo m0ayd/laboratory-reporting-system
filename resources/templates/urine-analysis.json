@@ -1,0 +1,149 @@
+{
+  "id": "template-urine-analysis",
+  "name": "Urine Analysis (U.G)",
+  "nameArabic": "تحليل البول",
+  "category": "Routine General Tests",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-color",
+      "name": "Color",
+      "nameArabic": "اللون",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Straw", "Yellow", "Dark Yellow", "Amber", "Red"],
+      "referenceRanges": [],
+      "order": 1
+    },
+    {
+      "id": "field-aspect",
+      "name": "Aspect",
+      "nameArabic": "المظهر",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Clear", "Sl. Turbid", "Turbid"],
+      "referenceRanges": [],
+      "order": 2
+    },
+    {
+      "id": "field-ph",
+      "name": "Reaction (pH)",
+      "nameArabic": "التفاعل",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["5.0", "5.5", "6.0", "6.5", "7.0", "7.5", "8.0", "8.5", "9.0"],
+      "referenceRanges": [],
+      "order": 3
+    },
+    {
+      "id": "field-protein",
+      "name": "Protein",
+      "nameArabic": "البروتين",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Trace", "+", "++", "+++", "++++"],
+      "referenceRanges": [],
+      "order": 4
+    },
+    {
+      "id": "field-glucose",
+      "name": "Glucose",
+      "nameArabic": "السكر",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Trace", "+", "++", "+++", "++++"],
+      "referenceRanges": [],
+      "order": 5
+    },
+    {
+      "id": "field-ketones",
+      "name": "Ketones",
+      "nameArabic": "الكيتون",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Trace", "+", "++", "+++", "++++"],
+      "referenceRanges": [],
+      "order": 6
+    },
+    {
+      "id": "field-bilirubin",
+      "name": "Bilirubin",
+      "nameArabic": "البيليروبين",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Trace", "+", "++", "+++", "++++"],
+      "referenceRanges": [],
+      "order": 7
+    },
+    {
+      "id": "field-nitrite",
+      "name": "Nitrite",
+      "nameArabic": "النيتريت",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Trace", "+", "++", "+++", "++++"],
+      "referenceRanges": [],
+      "order": 8
+    },
+    {
+      "id": "field-puscells",
+      "name": "Pus Cells",
+      "nameArabic": "خلايا صديدية",
+      "type": "text",
+      "unit": "/HPF",
+      "referenceRanges": [{"id": "ref-pus", "gender": "both", "min": 0, "max": 5, "displayText": "0 - 5"}],
+      "order": 9
+    },
+    {
+      "id": "field-rbcs",
+      "name": "RBCs",
+      "nameArabic": "كريات حمراء",
+      "type": "text",
+      "unit": "/HPF",
+      "referenceRanges": [{"id": "ref-rbc", "gender": "both", "min": 0, "max": 3, "displayText": "0 - 3"}],
+      "order": 10
+    },
+    {
+      "id": "field-epithelial",
+      "name": "Epithelial Cells",
+      "nameArabic": "خلايا طلائية",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Nil", "Few", "Moderate", "Plenty"],
+      "referenceRanges": [],
+      "order": 11
+    },
+    {
+      "id": "field-crystals",
+      "name": "Crystals",
+      "nameArabic": "بلورات",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Nil", "Few", "Moderate", "Plenty"],
+      "referenceRanges": [],
+      "order": 12
+    },
+    {
+      "id": "field-amorphous",
+      "name": "Amorphous",
+      "nameArabic": "رواسب",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Nil", "Few", "Moderate", "Plenty"],
+      "referenceRanges": [],
+      "order": 13
+    },
+    {
+      "id": "field-bacteria",
+      "name": "Bacteria",
+      "nameArabic": "بكتيريا",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Nil", "Few", "Moderate", "Plenty"],
+      "referenceRanges": [],
+      "order": 14
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

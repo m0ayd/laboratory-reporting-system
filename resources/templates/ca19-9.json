@@ -1,0 +1,20 @@
+{
+  "id": "template-ca19-9",
+  "name": "Ca19 - 9",
+  "nameArabic": "دلالة أورام البنكرياس",
+  "category": "Tumor Markers",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-ca199",
+      "name": "CA 19-9",
+      "nameArabic": "دلالة أورام البنكرياس",
+      "type": "text",
+      "unit": "U/mL",
+      "referenceRanges": [{"id": "ref-ca199", "gender": "both", "max": 37, "displayText": "< 37"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "template-serum-hcg",
+  "name": "Serum HCG",
+  "nameArabic": "اختبار الحمل بالدم",
+  "category": "Serology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-shcg",
+      "name": "Serum HCG",
+      "nameArabic": "اختبار الحمل",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

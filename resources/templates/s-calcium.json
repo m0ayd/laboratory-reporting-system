@@ -1,0 +1,20 @@
+{
+  "id": "template-s-calcium",
+  "name": "S. Ca++",
+  "nameArabic": "كالسيوم الدم",
+  "category": "Clinical Chemistry",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-calcium",
+      "name": "Serum Calcium",
+      "nameArabic": "كالسيوم الدم",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-ca", "gender": "both", "min": 8.5, "max": 10.5, "displayText": "8.5 - 10.5"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

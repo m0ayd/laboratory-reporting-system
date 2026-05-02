@@ -1,0 +1,21 @@
+{
+  "id": "template-ict-syphilis",
+  "name": "ICT for syphilis",
+  "nameArabic": "اختبار الزهري",
+  "category": "Virology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-syphilis",
+      "name": "Syphilis",
+      "nameArabic": "الزهري",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

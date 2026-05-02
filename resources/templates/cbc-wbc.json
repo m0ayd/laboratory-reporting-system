@@ -1,0 +1,74 @@
+{
+  "id": "template-cbc-wbc",
+  "name": "CBC - WBC",
+  "nameArabic": "صورة دم - كريات بيضاء",
+  "category": "Hematology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-wbc",
+      "name": "WBC",
+      "nameArabic": "كريات الدم البيضاء",
+      "type": "text",
+      "unit": "10^9/L",
+      "referenceRanges": [{"id": "ref-wbc", "gender": "both", "min": 4, "max": 11, "displayText": "4 – 11"}],
+      "order": 1
+    },
+    {
+      "id": "field-lym-abs",
+      "name": "LYM#",
+      "nameArabic": "الخلايا الليمفاوية (عدد)",
+      "type": "text",
+      "unit": "10^9/L",
+      "referenceRanges": [{"id": "ref-lym-abs", "gender": "both", "min": 1.0, "max": 4.0, "displayText": "1.0 – 4.0"}],
+      "order": 2
+    },
+    {
+      "id": "field-mxd-abs",
+      "name": "MXD#",
+      "nameArabic": "الخلايا المختلطة (عدد)",
+      "type": "text",
+      "unit": "10^9/L",
+      "referenceRanges": [{"id": "ref-mxd-abs", "gender": "both", "min": 0.1, "max": 1.0, "displayText": "0.1 – 1.0"}],
+      "order": 3
+    },
+    {
+      "id": "field-neut-abs",
+      "name": "NEUT#",
+      "nameArabic": "الخلايا المتعادلة (عدد)",
+      "type": "text",
+      "unit": "10^9/L",
+      "referenceRanges": [{"id": "ref-neut-abs", "gender": "both", "min": 2.0, "max": 7.5, "displayText": "2.0 – 7.5"}],
+      "order": 4
+    },
+    {
+      "id": "field-lym-pct",
+      "name": "LYM%",
+      "nameArabic": "الخلايا الليمفاوية (نسبة)",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-lym-pct", "gender": "both", "min": 20, "max": 40, "displayText": "20 – 40"}],
+      "order": 5
+    },
+    {
+      "id": "field-mxd-pct",
+      "name": "MXD%",
+      "nameArabic": "الخلايا المختلطة (نسبة)",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-mxd-pct", "gender": "both", "min": 1, "max": 12, "displayText": "1 – 12"}],
+      "order": 6
+    },
+    {
+      "id": "field-neut-pct",
+      "name": "NEUT%",
+      "nameArabic": "الخلايا المتعادلة (نسبة)",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-neut-pct", "gender": "both", "min": 40, "max": 75, "displayText": "40 – 75"}],
+      "order": 7
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-06T00:00:00.000Z"
+}

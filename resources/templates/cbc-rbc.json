@@ -1,0 +1,83 @@
+{
+  "id": "template-cbc-rbc",
+  "name": "CBC - RBC",
+  "nameArabic": "صورة دم - كريات حمراء",
+  "category": "Hematology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-rbc",
+      "name": "RBC",
+      "nameArabic": "كريات الدم الحمراء",
+      "type": "text",
+      "unit": "10^12/L",
+      "referenceRanges": [{"id": "ref-rbc", "gender": "both", "min": 3.5, "max": 5.5, "displayText": "3.5 – 5.5"}],
+      "order": 1
+    },
+    {
+      "id": "field-hgb",
+      "name": "HGB",
+      "nameArabic": "الهيموجلوبين",
+      "type": "text",
+      "unit": "g/dL",
+      "referenceRanges": [{"id": "ref-hgb", "gender": "both", "min": 12.0, "max": 17.0, "displayText": "12.0 – 17.0"}],
+      "order": 2
+    },
+    {
+      "id": "field-hct",
+      "name": "HCT",
+      "nameArabic": "الهيماتوكريت",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-hct", "gender": "both", "min": 35, "max": 50, "displayText": "35 – 50"}],
+      "order": 3
+    },
+    {
+      "id": "field-mcv",
+      "name": "MCV",
+      "nameArabic": "متوسط حجم الكرية",
+      "type": "text",
+      "unit": "fL",
+      "referenceRanges": [{"id": "ref-mcv", "gender": "both", "min": 80, "max": 100, "displayText": "80 – 100"}],
+      "order": 4
+    },
+    {
+      "id": "field-mch",
+      "name": "MCH",
+      "nameArabic": "متوسط هيموجلوبين الكرية",
+      "type": "text",
+      "unit": "pg",
+      "referenceRanges": [{"id": "ref-mch", "gender": "both", "min": 27, "max": 34, "displayText": "27 – 34"}],
+      "order": 5
+    },
+    {
+      "id": "field-mchc",
+      "name": "MCHC",
+      "nameArabic": "تركيز الهيموجلوبين",
+      "type": "text",
+      "unit": "g/dL",
+      "referenceRanges": [{"id": "ref-mchc", "gender": "both", "min": 32, "max": 36, "displayText": "32 – 36"}],
+      "order": 6
+    },
+    {
+      "id": "field-rdw-cv",
+      "name": "RDW-CV",
+      "nameArabic": "توزيع عرض كريات الدم الحمراء",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-rdw-cv", "gender": "both", "min": 11.5, "max": 14.5, "displayText": "11.5 – 14.5"}],
+      "order": 7
+    },
+    {
+      "id": "field-rdw-sd",
+      "name": "RDW-SD",
+      "nameArabic": "الانحراف المعياري",
+      "type": "text",
+      "unit": "fL",
+      "referenceRanges": [{"id": "ref-rdw-sd", "gender": "both", "min": 35, "max": 56, "displayText": "35 – 56"}],
+      "order": 8
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-06T00:00:00.000Z"
+}

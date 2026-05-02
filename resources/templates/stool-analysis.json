@@ -1,0 +1,81 @@
+{
+  "id": "template-stool-analysis",
+  "name": "Stool Analysis (S.G)",
+  "nameArabic": "تحليل البراز",
+  "category": "Routine General Tests",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-color",
+      "name": "Color",
+      "nameArabic": "اللون",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Brown", "Yellow", "Green", "Black"],
+      "referenceRanges": [],
+      "order": 1
+    },
+    {
+      "id": "field-consistency",
+      "name": "Consistency",
+      "nameArabic": "القوام",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Formed", "Semi-formed", "Soft", "Loose"],
+      "referenceRanges": [],
+      "order": 2
+    },
+    {
+      "id": "field-ova",
+      "name": "Ova",
+      "nameArabic": "بويضات",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Nil", "Seen", "Few", "Moderate", "Plenty"],
+      "referenceRanges": [],
+      "order": 3
+    },
+    {
+      "id": "field-cysts",
+      "name": "Cysts",
+      "nameArabic": "أكياس",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Nil", "Seen", "Few", "Moderate", "Plenty"],
+      "referenceRanges": [],
+      "order": 4
+    },
+    {
+      "id": "field-trophozoite",
+      "name": "Trophozoite",
+      "nameArabic": "أطوار نشطة",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Nil", "Seen", "Few", "Moderate", "Plenty"],
+      "referenceRanges": [],
+      "order": 5
+    },
+    {
+      "id": "field-reducing",
+      "name": "Reducing Substances",
+      "nameArabic": "مواد مختزلة",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Trace", "+", "++", "+++", "++++"],
+      "referenceRanges": [],
+      "order": 6
+    },
+    {
+      "id": "field-occult",
+      "name": "Occult Blood",
+      "nameArabic": "دم خفي",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 7
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

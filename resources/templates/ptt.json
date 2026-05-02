@@ -1,0 +1,20 @@
+{
+  "id": "template-ptt",
+  "name": "PTT",
+  "nameArabic": "زمن الثرومبوبلاستين",
+  "category": "Coagulation",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-ptt",
+      "name": "PTT",
+      "nameArabic": "زمن الثرومبوبلاستين",
+      "type": "text",
+      "unit": "sec",
+      "referenceRanges": [{"id": "ref-ptt", "gender": "both", "min": 25, "max": 35, "displayText": "25 - 35"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "template-stool-reducing-substance",
+  "name": "Stool for reducing substance",
+  "nameArabic": "مواد مختزلة في البراز",
+  "category": "Stool Analysis",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-reducing",
+      "name": "Reducing Substances",
+      "nameArabic": "مواد مختزلة",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Trace", "+", "++", "+++", "++++"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

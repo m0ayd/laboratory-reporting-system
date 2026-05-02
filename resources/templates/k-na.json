@@ -1,0 +1,29 @@
+{
+  "id": "template-k-na",
+  "name": "K+ & Na+",
+  "nameArabic": "البوتاسيوم والصوديوم",
+  "category": "Clinical Chemistry",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-potassium",
+      "name": "Potassium (K+)",
+      "nameArabic": "البوتاسيوم",
+      "type": "text",
+      "unit": "mEq/L",
+      "referenceRanges": [{"id": "ref-k", "gender": "both", "min": 3.5, "max": 5.0, "displayText": "3.5 - 5.0"}],
+      "order": 1
+    },
+    {
+      "id": "field-sodium",
+      "name": "Sodium (Na+)",
+      "nameArabic": "الصوديوم",
+      "type": "text",
+      "unit": "mEq/L",
+      "referenceRanges": [{"id": "ref-na", "gender": "both", "min": 136, "max": 145, "displayText": "136 - 145"}],
+      "order": 2
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

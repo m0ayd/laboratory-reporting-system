@@ -1,0 +1,20 @@
+{
+  "id": "template-digital-pregnancy",
+  "name": "Digital Pregnancy Test",
+  "nameArabic": "اختبار الحمل الرقمي",
+  "category": "Serology",
+  "isComplex": true,
+  "fields": [
+    {
+      "id": "field-qbhcg",
+      "name": "Q.B-HCG",
+      "nameArabic": "هرمون الحمل الكمي",
+      "type": "text",
+      "unit": "mIU/mL",
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-05T00:00:00.000Z"
+}

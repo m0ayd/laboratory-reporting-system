@@ -1,0 +1,20 @@
+{
+  "id": "template-ft3",
+  "name": "FT3",
+  "nameArabic": "هرمون T3 الحر",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-ft3",
+      "name": "Free T3",
+      "nameArabic": "هرمون T3 الحر",
+      "type": "text",
+      "unit": "pg/mL",
+      "referenceRanges": [{"id": "ref-ft3", "gender": "both", "min": 2.0, "max": 4.4, "displayText": "2.0 - 4.4"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

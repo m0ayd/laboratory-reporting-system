@@ -1,0 +1,21 @@
+{
+  "id": "template-brucella",
+  "name": "Brucella",
+  "nameArabic": "البروسيلا",
+  "category": "Microbiology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-brucella",
+      "name": "Widal (Brucellosis)",
+      "nameArabic": "فيدال (البروسيلا)",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

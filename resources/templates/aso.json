@@ -1,0 +1,21 @@
+{
+  "id": "template-aso",
+  "name": "ASO",
+  "nameArabic": "مضاد الستربتوليسين",
+  "category": "Serology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-aso",
+      "name": "ASO Titer",
+      "nameArabic": "عيار ASO",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "1:20", "1:40", "1:80", "1:160", "1:320", "1:640"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "template-torch",
+  "name": "TORCH",
+  "nameArabic": "فحص تورش",
+  "category": "Serology",
+  "isComplex": true,
+  "fields": [
+    {
+      "id": "field-toxo-igg",
+      "name": "Toxoplasma IgG",
+      "nameArabic": "توكسوبلازما IgG",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 1
+    },
+    {
+      "id": "field-toxo-igm",
+      "name": "Toxoplasma IgM",
+      "nameArabic": "توكسوبلازما IgM",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 2
+    },
+    {
+      "id": "field-rubella-igg",
+      "name": "Rubella IgG",
+      "nameArabic": "الحصبة الألمانية IgG",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 3
+    },
+    {
+      "id": "field-rubella-igm",
+      "name": "Rubella IgM",
+      "nameArabic": "الحصبة الألمانية IgM",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 4
+    },
+    {
+      "id": "field-cmv-igg",
+      "name": "CMV IgG",
+      "nameArabic": "الفيروس المضخم للخلايا IgG",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 5
+    },
+    {
+      "id": "field-cmv-igm",
+      "name": "CMV IgM",
+      "nameArabic": "الفيروس المضخم للخلايا IgM",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 6
+    },
+    {
+      "id": "field-hsv-igg",
+      "name": "HSV IgG",
+      "nameArabic": "الهربس IgG",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 7
+    },
+    {
+      "id": "field-hsv-igm",
+      "name": "HSV IgM",
+      "nameArabic": "الهربس IgM",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 8
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

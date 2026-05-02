@@ -1,0 +1,20 @@
+{
+  "id": "template-retics-count",
+  "name": "Retics count",
+  "nameArabic": "عدد الخلايا الشبكية",
+  "category": "Hematology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-retics",
+      "name": "Reticulocyte Count",
+      "nameArabic": "عدد الخلايا الشبكية",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-retics", "gender": "both", "min": 0.5, "max": 2.5, "displayText": "0.5 - 2.5"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

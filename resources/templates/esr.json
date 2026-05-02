@@ -1,0 +1,20 @@
+{
+  "id": "template-esr",
+  "name": "ESR",
+  "nameArabic": "سرعة الترسيب",
+  "category": "Hematology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-esr",
+      "name": "ESR",
+      "nameArabic": "سرعة الترسيب",
+      "type": "text",
+      "unit": "mm/hr",
+      "referenceRanges": [{"id": "ref-esr-m", "gender": "male", "min": 0, "max": 15, "displayText": "0 - 15"}, {"id": "ref-esr-f", "gender": "female", "min": 0, "max": 20, "displayText": "0 - 20"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "template-cbc-plt",
+  "name": "CBC - PLT",
+  "nameArabic": "صورة دم - صفائح دموية",
+  "category": "Hematology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-plt",
+      "name": "PLT",
+      "nameArabic": "الصفائح الدموية",
+      "type": "text",
+      "unit": "10^9/L",
+      "referenceRanges": [{"id": "ref-plt", "gender": "both", "min": 150, "max": 450, "displayText": "150 – 450"}],
+      "order": 1
+    },
+    {
+      "id": "field-mpv",
+      "name": "MPV",
+      "nameArabic": "متوسط حجم الصفائح",
+      "type": "text",
+      "unit": "fL",
+      "referenceRanges": [{"id": "ref-mpv", "gender": "both", "min": 7.0, "max": 12.0, "displayText": "7.0 – 12.0"}],
+      "order": 2
+    },
+    {
+      "id": "field-pdw",
+      "name": "PDW",
+      "nameArabic": "توزيع عرض الصفائح",
+      "type": "text",
+      "unit": "fL",
+      "referenceRanges": [{"id": "ref-pdw", "gender": "both", "min": 9.0, "max": 18.0, "displayText": "9.0 – 18.0"}],
+      "order": 3
+    },
+    {
+      "id": "field-pct",
+      "name": "PCT",
+      "nameArabic": "نسبة الصفائح",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-pct", "gender": "both", "min": 0.15, "max": 0.35, "displayText": "0.15 – 0.35"}],
+      "order": 4
+    },
+    {
+      "id": "field-p-lcc",
+      "name": "P-LCC",
+      "nameArabic": "عدد الصفائح الكبيرة",
+      "type": "text",
+      "unit": "10^9/L",
+      "referenceRanges": [{"id": "ref-p-lcc", "gender": "both", "min": 30, "max": 90, "displayText": "30 – 90"}],
+      "order": 5
+    },
+    {
+      "id": "field-p-lcr",
+      "name": "P-LCR",
+      "nameArabic": "نسبة الصفائح الكبيرة",
+      "type": "text",
+      "unit": "%",
+      "referenceRanges": [{"id": "ref-p-lcr", "gender": "both", "min": 11.0, "max": 45.0, "displayText": "11.0 – 45.0"}],
+      "order": 6
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-06T00:00:00.000Z"
+}

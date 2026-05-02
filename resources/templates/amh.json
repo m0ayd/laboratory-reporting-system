@@ -1,0 +1,20 @@
+{
+  "id": "template-amh",
+  "name": "A.M.H",
+  "nameArabic": "هرمون AMH",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-amh",
+      "name": "AMH",
+      "nameArabic": "هرمون AMH",
+      "type": "text",
+      "unit": "ng/mL",
+      "referenceRanges": [{"id": "ref-amh", "gender": "female", "min": 1.0, "max": 3.0, "displayText": "1.0 - 3.0"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

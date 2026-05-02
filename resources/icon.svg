@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Background circle -->
+  <circle cx="128" cy="128" r="120" fill="#2563eb"/>
+  
+  <!-- Lab flask shape -->
+  <path d="M100 60 L100 100 L70 160 Q60 180 80 195 L176 195 Q196 180 186 160 L156 100 L156 60" 
+        fill="white" stroke="white" stroke-width="2"/>
+  
+  <!-- Flask neck -->
+  <rect x="95" y="45" width="66" height="20" rx="3" fill="white"/>
+  
+  <!-- Liquid in flask -->
+  <path d="M80 165 Q75 175 85 185 L171 185 Q181 175 176 165 L150 120 L106 120 Z" 
+        fill="#22c55e"/>
+  
+  <!-- Bubbles -->
+  <circle cx="110" cy="150" r="8" fill="#86efac"/>
+  <circle cx="140" cy="160" r="6" fill="#86efac"/>
+  <circle cx="125" cy="140" r="5" fill="#86efac"/>
+  
+  <!-- Cross/Plus medical symbol -->
+  <rect x="118" y="200" width="20" height="40" rx="2" fill="white"/>
+  <rect x="108" y="210" width="40" height="20" rx="2" fill="white"/>
+</svg>

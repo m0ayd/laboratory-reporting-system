@@ -1,0 +1,32 @@
+Laboratory Reporting System
+Copyright (c) 2026 Al-Radwan Advanced Laboratory
+
+SOFTWARE LICENSE AGREEMENT
+
+This software is provided for use by Al-Radwan Advanced Laboratory 
+(معمل الرضوان المتطــور للتحاليل الطبية) and its authorized personnel.
+
+TERMS OF USE:
+
+1. This software is licensed, not sold. Al-Radwan Advanced Laboratory 
+   retains all ownership rights to the software.
+
+2. You may install and use this software on computers owned or operated 
+   by Al-Radwan Advanced Laboratory.
+
+3. You may not distribute, sublicense, or transfer this software to 
+   third parties without written permission.
+
+4. The software is provided "as is" without warranty of any kind.
+
+5. In no event shall the authors be liable for any damages arising from 
+   the use of this software.
+
+DATA PRIVACY:
+
+- All patient data is stored locally on your computer.
+- No data is transmitted to external servers.
+- You are responsible for maintaining appropriate backups.
+- Ensure compliance with local healthcare data regulations.
+
+For support, contact Al-Radwan Advanced Laboratory.

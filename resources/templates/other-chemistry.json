@@ -1,0 +1,38 @@
+{
+  "id": "template-other-chemistry",
+  "name": "Other chemistry",
+  "nameArabic": "كيمياء أخرى",
+  "category": "Clinical Chemistry",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-test-name",
+      "name": "Test Name",
+      "nameArabic": "اسم الفحص",
+      "type": "text",
+      "unit": "",
+      "referenceRanges": [],
+      "order": 1
+    },
+    {
+      "id": "field-result",
+      "name": "Result",
+      "nameArabic": "النتيجة",
+      "type": "text",
+      "unit": "",
+      "referenceRanges": [],
+      "order": 2
+    },
+    {
+      "id": "field-unit",
+      "name": "Unit",
+      "nameArabic": "الوحدة",
+      "type": "text",
+      "unit": "",
+      "referenceRanges": [],
+      "order": 3
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

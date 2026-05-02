@@ -1,0 +1,74 @@
+{
+  "id": "template-lft-e",
+  "name": "LFT + e",
+  "nameArabic": "وظائف الكبد + الكترولايت",
+  "category": "Clinical Chemistry",
+  "isComplex": true,
+  "fields": [
+    {
+      "id": "field-sgot",
+      "name": "SGOT (AST)",
+      "nameArabic": "إنزيم الكبد AST",
+      "type": "text",
+      "unit": "U/L",
+      "referenceRanges": [{"id": "ref-sgot", "gender": "both", "max": 40, "displayText": "< 40"}],
+      "order": 1
+    },
+    {
+      "id": "field-sgpt",
+      "name": "SGPT (ALT)",
+      "nameArabic": "إنزيم الكبد ALT",
+      "type": "text",
+      "unit": "U/L",
+      "referenceRanges": [{"id": "ref-sgpt", "gender": "both", "max": 41, "displayText": "< 41"}],
+      "order": 2
+    },
+    {
+      "id": "field-alp",
+      "name": "ALP",
+      "nameArabic": "الفوسفاتيز القلوي",
+      "type": "text",
+      "unit": "U/L",
+      "referenceRanges": [{"id": "ref-alp", "gender": "both", "min": 44, "max": 147, "displayText": "44 - 147"}],
+      "order": 3
+    },
+    {
+      "id": "field-tbil",
+      "name": "Total Bilirubin",
+      "nameArabic": "البيليروبين الكلي",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-tbil", "gender": "both", "max": 1.2, "displayText": "< 1.2"}],
+      "order": 4
+    },
+    {
+      "id": "field-dbil",
+      "name": "Direct Bilirubin",
+      "nameArabic": "البيليروبين المباشر",
+      "type": "text",
+      "unit": "mg/dL",
+      "referenceRanges": [{"id": "ref-dbil", "gender": "both", "max": 0.3, "displayText": "< 0.3"}],
+      "order": 5
+    },
+    {
+      "id": "field-potassium",
+      "name": "Potassium (K+)",
+      "nameArabic": "البوتاسيوم",
+      "type": "text",
+      "unit": "mEq/L",
+      "referenceRanges": [{"id": "ref-k", "gender": "both", "min": 3.5, "max": 5.0, "displayText": "3.5 - 5.0"}],
+      "order": 6
+    },
+    {
+      "id": "field-sodium",
+      "name": "Sodium (Na+)",
+      "nameArabic": "الصوديوم",
+      "type": "text",
+      "unit": "mEq/L",
+      "referenceRanges": [{"id": "ref-na", "gender": "both", "min": 136, "max": 145, "displayText": "136 - 145"}],
+      "order": 7
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

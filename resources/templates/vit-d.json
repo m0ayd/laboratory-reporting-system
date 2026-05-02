@@ -1,0 +1,20 @@
+{
+  "id": "template-vit-d",
+  "name": "Vit D",
+  "nameArabic": "فيتامين د",
+  "category": "Vitamins",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-vitd",
+      "name": "Vitamin D",
+      "nameArabic": "فيتامين د",
+      "type": "text",
+      "unit": "ng/mL",
+      "referenceRanges": [{"id": "ref-vitd", "gender": "both", "min": 30, "max": 100, "displayText": "30 - 100"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "template-rh-factor",
+  "name": "Rh Factor",
+  "nameArabic": "عامل الريسوس",
+  "category": "Serology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-rh",
+      "name": "Rh Factor",
+      "nameArabic": "عامل الريسوس",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

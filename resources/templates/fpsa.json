@@ -1,0 +1,20 @@
+{
+  "id": "template-fpsa",
+  "name": "FPSA",
+  "nameArabic": "PSA الحر",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-fpsa",
+      "name": "Free PSA",
+      "nameArabic": "PSA الحر",
+      "type": "text",
+      "unit": "ng/mL",
+      "referenceRanges": [{"id": "ref-fpsa", "gender": "male", "displayText": "Ratio based"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

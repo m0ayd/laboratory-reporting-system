@@ -1,0 +1,21 @@
+{
+  "id": "template-fob",
+  "name": "FOB (occult blood)",
+  "nameArabic": "دم خفي في البراز",
+  "category": "Stool Analysis",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-fob",
+      "name": "Fecal Occult Blood",
+      "nameArabic": "دم خفي في البراز",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

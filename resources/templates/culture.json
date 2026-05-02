@@ -1,0 +1,49 @@
+{
+  "id": "template-culture",
+  "name": "Culture",
+  "nameArabic": "مزرعة",
+  "category": "Microbiology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-specimen",
+      "name": "Specimen",
+      "nameArabic": "نوع العينة",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Urine", "Blood", "Stool", "Sputum", "Wound Swab", "Throat Swab", "Other"],
+      "referenceRanges": [],
+      "order": 1
+    },
+    {
+      "id": "field-result",
+      "name": "Culture Result",
+      "nameArabic": "نتيجة المزرعة",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["No Growth", "Growth Detected"],
+      "referenceRanges": [],
+      "order": 2
+    },
+    {
+      "id": "field-organism",
+      "name": "Organism",
+      "nameArabic": "الكائن الدقيق",
+      "type": "textarea",
+      "unit": "",
+      "referenceRanges": [],
+      "order": 3
+    },
+    {
+      "id": "field-sensitivity",
+      "name": "Sensitivity",
+      "nameArabic": "الحساسية للمضادات",
+      "type": "textarea",
+      "unit": "",
+      "referenceRanges": [],
+      "order": 4
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

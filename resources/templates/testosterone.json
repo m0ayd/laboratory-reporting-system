@@ -1,0 +1,20 @@
+{
+  "id": "template-testosterone",
+  "name": "Testosterone",
+  "nameArabic": "التستوستيرون",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-testosterone",
+      "name": "Testosterone",
+      "nameArabic": "التستوستيرون",
+      "type": "text",
+      "unit": "ng/dL",
+      "referenceRanges": [{"id": "ref-test-m", "gender": "male", "min": 240, "max": 950, "displayText": "240 - 950"}, {"id": "ref-test-f", "gender": "female", "min": 8, "max": 60, "displayText": "8 - 60"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

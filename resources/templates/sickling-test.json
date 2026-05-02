@@ -1,0 +1,21 @@
+{
+  "id": "template-sickling-test",
+  "name": "Sickling test",
+  "nameArabic": "اختبار التمنجل",
+  "category": "Hematology",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-sickling",
+      "name": "Sickling Test",
+      "nameArabic": "اختبار التمنجل",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Negative", "Positive"],
+      "referenceRanges": [],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

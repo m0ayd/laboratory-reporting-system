@@ -1,0 +1,20 @@
+{
+  "id": "template-b12",
+  "name": "B12",
+  "nameArabic": "فيتامين ب12",
+  "category": "Vitamins",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-b12",
+      "name": "Vitamin B12",
+      "nameArabic": "فيتامين ب12",
+      "type": "text",
+      "unit": "pg/mL",
+      "referenceRanges": [{"id": "ref-b12", "gender": "both", "min": 200, "max": 900, "displayText": "200 - 900"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

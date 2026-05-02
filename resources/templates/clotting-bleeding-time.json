@@ -1,0 +1,29 @@
+{
+  "id": "template-clotting-bleeding-time",
+  "name": "Clotting time, bleeding time",
+  "nameArabic": "زمن التجلط والنزف",
+  "category": "Coagulation",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-clotting",
+      "name": "Clotting Time",
+      "nameArabic": "زمن التجلط",
+      "type": "text",
+      "unit": "min",
+      "referenceRanges": [{"id": "ref-ct", "gender": "both", "min": 4, "max": 10, "displayText": "4 - 10"}],
+      "order": 1
+    },
+    {
+      "id": "field-bleeding",
+      "name": "Bleeding Time",
+      "nameArabic": "زمن النزف",
+      "type": "text",
+      "unit": "min",
+      "referenceRanges": [{"id": "ref-bt", "gender": "both", "min": 1, "max": 6, "displayText": "1 - 6"}],
+      "order": 2
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

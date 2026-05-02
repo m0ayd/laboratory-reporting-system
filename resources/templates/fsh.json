@@ -1,0 +1,20 @@
+{
+  "id": "template-fsh",
+  "name": "FSH",
+  "nameArabic": "هرمون FSH",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-fsh",
+      "name": "FSH",
+      "nameArabic": "هرمون FSH",
+      "type": "text",
+      "unit": "mIU/mL",
+      "referenceRanges": [{"id": "ref-fsh-m", "gender": "male", "min": 1.5, "max": 12.4, "displayText": "1.5 - 12.4"}, {"id": "ref-fsh-f", "gender": "female", "min": 3.5, "max": 12.5, "displayText": "3.5 - 12.5"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

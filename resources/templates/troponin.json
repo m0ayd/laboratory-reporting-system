@@ -1,0 +1,20 @@
+{
+  "id": "template-troponin",
+  "name": "Troponin",
+  "nameArabic": "تروبونين",
+  "category": "Clinical Chemistry",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-troponin",
+      "name": "Troponin",
+      "nameArabic": "تروبونين",
+      "type": "text",
+      "unit": "ng/mL",
+      "referenceRanges": [{"id": "ref-trop", "gender": "both", "max": 0.04, "displayText": "< 0.04"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "template-lh",
+  "name": "LH",
+  "nameArabic": "هرمون LH",
+  "category": "Hormone Profile",
+  "isComplex": false,
+  "fields": [
+    {
+      "id": "field-lh",
+      "name": "LH",
+      "nameArabic": "هرمون LH",
+      "type": "text",
+      "unit": "mIU/mL",
+      "referenceRanges": [{"id": "ref-lh-m", "gender": "male", "min": 1.7, "max": 8.6, "displayText": "1.7 - 8.6"}, {"id": "ref-lh-f", "gender": "female", "min": 2.4, "max": 12.6, "displayText": "2.4 - 12.6"}],
+      "order": 1
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

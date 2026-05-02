@@ -1,0 +1,61 @@
+{
+  "id": "template-routine",
+  "name": "Routine (UG, SG, BFFM, U S/A)",
+  "nameArabic": "الفحوصات الروتينية",
+  "category": "Routine General Tests",
+  "isComplex": true,
+  "fields": [
+    {
+      "id": "field-ug-color",
+      "name": "Urine Color",
+      "nameArabic": "لون البول",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Straw", "Yellow", "Dark Yellow", "Amber", "Red"],
+      "referenceRanges": [],
+      "order": 1
+    },
+    {
+      "id": "field-ug-aspect",
+      "name": "Urine Aspect",
+      "nameArabic": "مظهر البول",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Clear", "Sl. Turbid", "Turbid"],
+      "referenceRanges": [],
+      "order": 2
+    },
+    {
+      "id": "field-sg-color",
+      "name": "Stool Color",
+      "nameArabic": "لون البراز",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Brown", "Yellow", "Green", "Black"],
+      "referenceRanges": [],
+      "order": 3
+    },
+    {
+      "id": "field-sg-consistency",
+      "name": "Stool Consistency",
+      "nameArabic": "قوام البراز",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["Formed", "Semi-formed", "Soft", "Loose"],
+      "referenceRanges": [],
+      "order": 4
+    },
+    {
+      "id": "field-bffm",
+      "name": "BFFM",
+      "nameArabic": "فيلم الدم للملاريا",
+      "type": "dropdown",
+      "unit": "",
+      "dropdownOptions": ["No parasites seen", "Seen (P. falciparum)", "Seen (P. vivax)"],
+      "referenceRanges": [],
+      "order": 5
+    }
+  ],
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}
